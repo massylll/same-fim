@@ -10,7 +10,7 @@ and (2) attaches a Tarone--Bonferroni FWER guarantee to every returned rule.
 
 Full method, theorems, and evaluation: Benarab, Necir & Aoures, "SAME: Similarity-Adaptive
 Monotonic Entropy Based Method for Frequent Itemsets Extraction" (2026, under
-review at *Big Data Mining and Analytics*).
+review at *Springer KAIS*).
 
 ## Install
 
